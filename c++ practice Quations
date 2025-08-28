@@ -1,0 +1,528 @@
+Q1)  Calculate area of circle 
+
+#include<iostream>
+#include<cmath>
+using namespace std;
+int main(){
+    float Radius,area;
+    cout<<"\nCalculate the area of"
+    cout<<"\nEnter Radius of circle :-  ";
+    cin>>Radius;
+    area = (22/7)*Radius*Radius;
+    cout<<"\rArea of circle is :- "<<area;
+}
+
+output:- 
+Enter Radius of circle :-  25
+Area of circle is :- 1875
+
+---------------------------------------------------------------
+
+Q2)  Find circumference of circle
+
+#include<iostream>
+using namespace std;
+int main(){
+    float radius,cf;//cf = circumference
+    cout<<"\nCalculate the circumference of circle ";
+    cout<<"\nEnter the radius of circle :- \n";
+    cin>>radius;
+    cf=(2*(22/7)*radius);
+    cout<<"\nCircumference of circle is :- "<<cf;
+}
+
+output:- 
+Calculate the circumference of circle 
+Enter the radius of circle :- 
+25
+
+Circumference of circle is :- 150
+
+---------------------------------------------------------------
+
+Q3) Calculate area of rectangle
+
+#include<iostream>
+using namespace std;
+int main(){
+float area,Length,Width;
+cout<<"\nCalculate the area of Rectangle ";
+cout<<"\nEnter the lenght & width of rectangle :- \n";
+cin>>Length>>Width;
+area = Length*Width;
+cout<<"\n Area of Rectangle is :- "<<area;
+}
+
+output:-
+Calculate the area of Rectangle 
+Enter the lenght & width of rectangle :- 
+12
+8
+
+ Area of Rectangle is :- 96
+
+---------------------------------------------------------------
+Q4)  Calculate volume of sphere
+
+#include<iostream>
+using namespace std;
+int main(){
+float radius,val;
+cout<<"\nCalculate volume of sphere ";
+cout<<"\nEnter the Radius :- ";
+cin>>radius;
+val = (4/2)*(22/7)*radius*radius*radius;
+cout<<"\n volume of sphere is :- "<<val;
+}
+
+output:- 
+Calculate volume of sphere 
+Enter the Radius :- 15
+
+ volume of sphere is :- 20250
+
+---------------------------------------------------------------
+@5)Find surface area of sphere
+
+#include<iostream>
+using namespace std;
+int main(){
+float radius,area;
+cout<<"\nFind surface area of sphere ";
+cout<<"\nEnter the Radius :- ";
+cin>>radius;
+area = 4*(22/7)*radius*radius;
+cout<<"\nsurface area of sphere is :- "<<area;
+}
+
+output:-
+Find surface area of sphere 
+Enter the Radius :- 16
+
+surface area of sphere is :- 3072
+
+---------------------------------------------------------------
+Q6)  Print gross salary of employee
+
+#include<iostream>
+using namespace std;
+int main(){
+float basic_Salary, gross_sal ,hra,da,bonus ;
+    cout<<"\nEnter Basic Salary of Employee is:- ";
+    cin>>basic_Salary;
+    hra=0.2*basic_Salary;
+    da=0.5*basic_Salary;
+    bonus=0.1*basic_Salary;
+    gross_sal=basic_Salary+hra+da+bonus;
+    cout<<"\nGross Salary of Employee is:- "<<gross_sal;
+}
+
+
+output:- 
+Enter Basic Salary of Employee is:- 51486
+
+Gross Salary of Employee is:- 92674.8
+
+---------------------------------------------------------------
+Q7) Print division scored by student distinction
+
+#include<iostream>
+using namespace std;
+int main(){
+    float marks;
+    cout<<"\nCalculate score of student";
+    cout<<"\nEnter student marks:- ";
+    cin>>marks;
+    if(marks< 0||marks>100){
+        cout<<"\nInvalid Marks. Put Valid Marks...";
+    }
+    else if(marks>=90){
+        cout<<"\nYou have "<<marks<<" marks so you are in Distintion.";
+    }
+    else if(marks>=80){
+        cout<<"\nYou have "<<marks<<" marks so you are in fist class ";
+    }
+    else if(marks>=60){
+        cout<<"\nYou have "<<marks<<" marks so you are in second class";
+    }
+    else if(marks>=40){
+        cout<<"\nYou have "<<marks<<" marks so you are pass ";
+    }
+    else{
+        cout<<"\nYou have "<<marks<<" marks so you are fail";
+    }
+}
+
+output:- 
+Calculate score of student
+Enter student marks:- 99
+
+You have 99 marks so you are in Distintion.
+
+
+---------------------------------------------------------------
+Q8)  Check if student scored distinction
+
+#include<iostream>
+using namespace std;
+int main(){
+    float marks;
+    cout<<"\n Check student scored distinction";
+    cout<<"\nEnter students marks :- ";
+    cin>>marks;
+    if(marks<=0||marks>=100){
+        cout<<"\nInvalid Marks. Put valid Marks";
+    }
+    else if(marks>=90){
+        cout<<"\nStudent scored Distinction ";
+    }
+    else{
+        cout<<"\nStudent not scored Distinction ";
+    }
+}
+
+output:- 
+ Check student scored distinction
+Enter students marks :- 89
+
+Student not scored Distinction 
+
+---------------------------------------------------------------
+Q9)  Check type of triangle
+
+#include <iostream>
+using namespace std;
+int main() {
+    float s1, s2, s3; //s = side
+    cout<<"Enter the first side lenght:- ";
+    cin >> s1;
+    cout<<"\nEnter the second side lenght:- ";
+    cin >> s2;
+    cout<<"\nEnter the third side lenght:- ";
+    cin >> s3;
+    if (s1<=0||s2<=0||s3<=0||s1+s2<=s3||s1+s3<=s2||s2+s3<=s1){
+    cout<<"\nLenght not valid.";
+    } 
+    else{
+        if(s1==s2&&s2==s3) {
+        cout << "This is a Equilateral Triangle. ";
+        } 
+        else if(s1==s2||s2==s3||s1==s3){
+        cout << "\nThis is an Isosceles Triangle. ";
+        } else {
+        cout << "\nThis is a Scalene Triangle. ";
+        }
+    }
+}
+
+output:-
+Enter the first side lenght:- 15
+
+Enter the second side lenght:- 15.6
+
+Enter the third side lenght:- 18.6
+
+This is a Scalene Triangle. 
+
+---------------------------------------------------------------
+
+Q10) Check alphabet is vowel or consonant
+
+#include<iostream>
+using namespace std;
+int main(){
+char alpha;
+cout<<"\nCheck alphabet is vowel or consonant ";
+cout<<"\nEnter a alphabet :- ";
+cin>>alpha;
+switch(toupper(alpha)){
+    case 'A':
+    cout<<"\n "<<alpha<<" is vowel";
+    break;
+    case 'E':
+    cout<<"\n "<<alpha<<" is vowel";
+    break;
+    case 'I':
+    cout<<"\n "<<alpha<<" is vowel";
+    break;
+    case 'O':
+    cout<<"\n "<<alpha<<" is vowel";
+    break;
+    case 'U':
+    cout<<"\n "<<alpha<<" is vovel";
+    break;
+    default:
+    cout<<"\n "<<alpha<<" is consonant";
+}
+}
+
+output:- 
+Check alphabet is vowel or consonant 
+Enter a alphabet :- a
+
+ a is vowel
+
+---------------------------------------------------------------
+
+Q11)  Print number pyramid pattern
+
+#include<iostream>
+using namespace std;
+int main(){
+	int i,k,j,space;
+	for(i=1,space=5;i<=5 && space>=1;space--,i++){
+	  for(k=1;k<=space;k++)
+	  cout<<" ";
+	  for(j=1;j<=i;j++)
+	  cout<<j<<" ";
+	  cout<<endl;
+}
+}
+
+output :- 
+     1 
+    1 2 
+   1 2 3 
+  1 2 3 4 
+ 1 2 3 4 5 
+
+---------------------------------------------------------------
+
+Q12)  Print inverted right angle triangle
+
+#include<iostream>
+using namespace std;
+int main(){
+	int i,j;
+	  for(i=5;i>=1;i--){
+	      for(j=1;j<=i;j++){
+	  cout<<" * ";
+	  }
+cout<<endl;
+}
+}
+
+output :- 
+
+ *  *  *  *  * 
+ *  *  *  * 
+ *  *  * 
+ *  * 
+ * 
+---------------------------------------------------------------
+
+Q13) Print alphabet right angle triangle
+
+#include<iostream>
+using namespace std;
+int main(){
+    int i,j;
+    char ch='A';
+    for(i=1;i<=5;i++) {
+        for(j=1;j<=i;j++) {
+            cout<<ch<<" ";
+            ch++;
+        }
+        cout << endl;
+    }
+}
+
+output :- 
+A 
+B C 
+D E F 
+G H I J 
+K L M N O 
+
+---------------------------------------------------------------
+
+Q14) Check number is prime or not
+
+#include<iostream>
+using namespace std;
+int main(){
+	int i,num,count=0;
+	cout<<"\n enter the number :- "<<endl;
+	cin>>num;
+	for(i=2;i<num;i++){
+		if(num%i==0){
+		count++;
+		}
+	}
+	if(count==0){
+			cout<<"\n number is prime\n";
+	}
+	else{
+		cout<<"\n number is not prime\n";
+	}
+}
+
+output :- enter the number :- 
+51
+
+ number is not prime
+
+---------------------------------------------------------------
+Q15) Find max & min array elements
+
+#include<iostream>
+using namespace std;
+int main(){
+	int i,arr[7],max,j,min,k;
+	cout<<"enter 7 elemets for array"<<endl;
+	for(i=0;i<5;i++){
+		cout<<"arr["<<i<<"]=";
+		cin>>arr[i];
+	}
+	max=arr[0];
+	min=arr[0];
+	for(i=0;i<5;i++){
+		if(max<arr[i]){
+			max=arr[i];
+			j=i;
+		}
+		if(min>arr[i]){
+			min=arr[i];
+			k=i;
+		}
+	}
+	cout<<"\n max element is arr["<<j<<"]="<<max;
+    cout<<"\n min element is arr["<<k<<"]="<<min;
+}
+
+output:- 
+enter 7 elemets for array
+arr[0]=5
+arr[1]=9
+arr[2]=47
+arr[3]=85
+arr[4]=0
+
+ max element is arr[3]=85
+ min element is arr[4]=0
+
+---------------------------------------------------------------
+Q16) Count frequency of each element
+
+#include<iostream>
+using namespace std;
+int main(){
+	int num,digit,digi,count;
+	cout<<"enter a number:- "<<endl;
+	cin>>num;
+	int temp=num,t_num;
+	while(temp>0){
+		count=0;
+		digit=temp%10;
+		t_num=num;
+		while(t_num>0){
+			digi=t_num%10;
+			if(digit==digi){
+				count++;
+			}
+			t_num=t_num/10;
+		}
+		cout<<"\n Frequency of"<<digit<<"="<<count;
+		int index=1,t_num2=temp,d,new_temp=0;
+		while(t_num2>0){
+			d=t_num2%10;
+			if(d !=digit){
+			    new_temp = d * index + new_temp;
+                index=index * 10;
+    			}
+    			t_num2=t_num2/10;
+		}
+		temp=new_temp;
+	}
+	}
+output :- 
+enter a number:- 
+45
+
+ Frequency of5=1
+ Frequency of4=1
+
+---------------------------------------------------------------
+Q17) Separate out +ve, -ve and 0s
+
+#include<iostream>
+using namespace std;
+int main(){
+	int n;
+	cout<<"enter a number for array size:- \n";
+	cin>>n;
+	int arr[n];
+	cout<<"\n enter "<<n<<" values for elements";
+	for(int i=0;i<n;i++){
+		cin>>arr[i];
+	}
+	cout<<"-----------------------------------\n";
+	cout<<"Positive Numbers";
+	
+	for(int i=0;i<n;i++){
+		if(arr[i]>0)
+		cout<<"\na["<<i<<"] = "<<arr[i];
+	}
+	cout<<"\n-----------------------------------\n";
+	cout<<"\nNegative numbers";
+		
+	for(int i=0;i<n;i++){
+		if(arr[i]<0)
+		cout<<endl<<"a["<<i<<"] = "<<arr[i];
+	}
+	cout<<"\n-----------------------------------\n";
+	cout<<"zero's";
+	for(int i=0;i<n;i++){
+		if(arr[i]==0)
+		cout<<endl<<"a["<<i<<"] = "<<arr[i];
+	}
+}
+
+output:- 
+enter a number for array size:- 
+0
+
+ enter 0 values for elements-----------------------------------
+Positive Numbers
+-----------------------------------
+
+Negative numbers
+-----------------------------------
+zero's
+
+---------------------------------------------------------------
+
+Q18) Reverse the array elements
+
+#include<iostream>
+using namespace std;
+
+int main(){
+	int n;
+	cout<<"enter a number for array size:- \n";
+	cin>>n;
+	
+	int arr[n];
+	cout<<"\n enter "<<n<<" values for elements";
+	
+	for(int i=0;i<n;i++){
+		cin>>arr[i];
+	}
+	cout<<"------------------------------------\n";
+
+	cout<<"Original array";
+	
+	for(int i=0;i<n;i++){
+		
+		cout<<endl<<"a["<<i<<"] = "<<arr[i];
+	}
+	cout<<endl<<"-----------------------------------\n";
+	cout<<"Reverse array";
+		
+	for(int i=n-1;i>=0;i--){
+	
+		cout<<endl<<"a["<<i<<"] = "<<arr[i];
+	}
+}
+
+output :- 
